@@ -1,0 +1,16 @@
+NOTICE
+
+The solver in this repository is original code written for the
+rubiks-cube-solver-01-run-20261129 competition on make.fun.
+
+It implements the two-phase algorithm published by Herbert Kociemba
+(https://kociemba.org/), using the cubie-level cube model and the
+54-letter facelet ordering (U, R, F, D, L, B) that the competition kit's
+generator/subject/cube.mjs defines; the kit's move numbering (face x 3 +
+power) is followed so solutions replay exactly under the kit's checker.
+
+The competition's house baseline (not part of this entry) is make.fun's
+two-phase 1.0.0, derived from cubejs 1.3.2 (MIT, (c) cubejs contributors,
+https://github.com/ldez/cubejs). No cubejs code is used in this entry;
+the algorithm's coordinate and pruning-table design follows the published
+two-phase literature.
